@@ -17,9 +17,9 @@ export default function Vision() {
           className="w-[85%] md:w-auto"
         >
           <Image
-            src="/vision.svg"
+            src="https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230428/vision_hyajmd.svg"
             alt="رؤيتنا"
-            width={600}   // على اللاب
+            width={600}
             height={400}
             className="object-contain brightness-90 w-full h-auto"
             priority
@@ -50,6 +50,7 @@ export default function Vision() {
           <p className="text-base md:text-lg leading-relaxed text-white/90 mb-4">
             أن نصبح من بين الشركات الرائدة في مجال التطوير العقاري والبنية التحتية في المملكة العربية السعودية، من خلال تنفيذ مشاريع عالية القيمة تجمع بين الابتكار والاستدامة، وتواكب تطلعات رؤية 2030 نحو مستقبل أكثر إشراقاً وازدهاراً.
           </p>
+
           <p className="text-base md:text-lg leading-relaxed text-white/80">
             رؤيتنا تتمحور حول الابتكار، الجودة، والاستدامة — نطمح إلى بناء
             مستقبل يعتمد على الذكاء، الجمال، والتكامل التقني في كل مشروع ننجزه.

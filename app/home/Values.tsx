@@ -5,37 +5,37 @@ import { motion } from "framer-motion";
 export default function Values() {
   const values = [
     {
-      icon: "/excellence.svg",
+      icon: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230431/excellence_q69m34.svg",
       title: "التميز",
       text: "نسعى لتقديم أعلى مستويات الجودة في كل ما نقوم به.",
       delay: 0.4,
     },
     {
-      icon: "/commitment.svg",
+      icon: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230434/commitment_a4tt08.svg",
       title: "الالتزام",
       text: "ننجز مشاريعنا وفق الجداول الزمنية والمعايير المعتمدة.",
       delay: 0.5,
     },
     {
-      icon: "/values.svg",
+      icon: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230552/values_v43hnq.svg",
       title: "الاستدامة",
       text: "نؤمن ببناء مستقبل يوازن بين التطور والبيئة.",
       delay: 0.6,
     },
     {
-      icon: "/innovation.svg",
+      icon: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230555/innovation_f0djdh.svg",
       title: "الابتكار",
       text: "نعمل على دمج التقنيات الحديثة والذكاء الاصطناعي في مشاريعنا.",
       delay: 0.7,
     },
     {
-      icon: "/trust.svg",
+      icon: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230549/trust_ukb6kn.svg",
       title: "الثقة والمصداقية",
       text: "نحرص على بناء علاقات طويلة الأمد مع عملائنا وشركائنا.",
       delay: 0.8,
     },
     {
-      icon: "/quality.svg",
+      icon: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230466/quality_hsozrj.svg",
       title: "الكفاءة",
       text: "نعتمد على كوادر بشرية محترفة قادرة على تحقيق نتائج متميزة.",
       delay: 0.9,
@@ -56,7 +56,7 @@ export default function Values() {
           className="w-[85%] md:w-[70%] lg:w-[60%]"
         >
           <Image
-            src="/values.svg"
+            src="https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230552/values_v43hnq.svg"
             alt="قيمنا"
             width={500}
             height={350}
@@ -66,9 +66,8 @@ export default function Values() {
         </motion.div>
       </div>
 
-      {/* القسم الأيمن (النص والمربع الزجاجي) */}
+      {/* القسم الأيمن */}
       <div className="relative w-full md:w-1/2 flex flex-col justify-center items-center md:items-start px-6 md:px-20 py-12 md:py-16">
-        {/* العنوان */}
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -83,8 +82,7 @@ export default function Values() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="relative backdrop-blur-md bg-white/10 border border-white/20 rounded-2xl shadow-2xl 
-                     p-6 md:p-10 max-w-xl fade-in"
+          className="relative backdrop-blur-md bg-white/10 border border-white/20 rounded-2xl shadow-2xl p-6 md:p-10 max-w-xl fade-in"
         >
           <p className="text-base md:text-lg leading-relaxed text-white/90 mb-6">
             نؤمن بأن النجاح الحقيقي ينبع من قيم راسخة توجه قراراتنا وأعمالنا كل يوم.
@@ -95,30 +93,29 @@ export default function Values() {
             {values.map((value, index) => (
               <li
                 key={index}
-                className="relative pl-16 md:pl-20" // مساحة لظهور الأيقونة خارج الصندوق
+                className="relative pl-16 md:pl-20"
               >
-                {/* الأيقونة المتحركة خارج المربع */}
                 <motion.div
-  initial={{ x: 100, opacity: 0, scale: 0.8 }}
-  animate={{ x: 0, opacity: 1, scale: 1 }}
-  transition={{
-    duration: 0.7,
-    delay: value.delay,
-    type: "spring",
-    stiffness: 80,
-  }}
-  className="absolute -left-6 md:-left-10 top-1/2 -translate-y-1/2 
-             w-16 h-16 md:w-20 md:h-20 rounded-full bg-[#F5F5F5] flex items-center justify-center 
-             shadow-lg shadow-white/20"
->
-  <Image
-    src={value.icon}
-    alt={value.title}
-    width={40}
-    height={40}
-    className="object-contain"
-  />
-</motion.div>
+                  initial={{ x: 100, opacity: 0, scale: 0.8 }}
+                  animate={{ x: 0, opacity: 1, scale: 1 }}
+                  transition={{
+                    duration: 0.7,
+                    delay: value.delay,
+                    type: "spring",
+                    stiffness: 80,
+                  }}
+                  className="absolute -left-6 md:-left-10 top-1/2 -translate-y-1/2 
+                             w-16 h-16 md:w-20 md:h-20 rounded-full bg-[#F5F5F5] flex items-center justify-center 
+                             shadow-lg shadow-white/20"
+                >
+                  <Image
+                    src={value.icon}
+                    alt={value.title}
+                    width={40}
+                    height={40}
+                    className="object-contain"
+                  />
+                </motion.div>
 
                 <p>
                   <span className="text-[#fdb81c] font-semibold">

@@ -1,4 +1,4 @@
-//app/home/projects.tsx
+// app/home/projects.tsx
 
 "use client";
 import { useRouter } from "next/navigation";
@@ -12,22 +12,27 @@ export default function Projects() {
       id="projects"
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
     >
-      {/* 🎥 خلفية الفيديو */}
+      {/* 🎥 خلفية الفيديو من Cloudinary */}
       <video
         className="absolute inset-0 w-full h-full object-cover opacity-50"
         autoPlay
         muted
         loop
         playsInline
-        src="/projects-bg.mp4" // ← اسم الفيديو داخل مجلد public
-      ></video>
+      >
+        <source
+          src="https://res.cloudinary.com/dyok8rqlg/video/upload/v1764232323/projects-bg_zcvbdt.mp4"
+          type="video/mp4"
+        />
+      </video>
 
       {/* طبقة شفافة داكنة لتوضيح النص */}
       <div className="absolute inset-0 bg-[#121921]/60"></div>
 
       {/* 🔳 المربعات */}
       <div className="relative z-10 flex flex-col md:flex-row gap-10 px-8 md:px-20 fade-in">
-        {/* مربع المشاريع الحالية */}
+        
+        {/* 🟦 مربع المشاريع الحالية */}
         <motion.div
           whileHover={{ scale: 0.95 }}
           transition={{ duration: 0.4, ease: "easeOut" }}
@@ -43,7 +48,7 @@ export default function Projects() {
           </p>
         </motion.div>
 
-        {/* مربع المشاريع المنجزة */}
+        {/* 🟩 مربع المشاريع المنجزة */}
         <motion.div
           whileHover={{ scale: 0.95 }}
           transition={{ duration: 0.4, ease: "easeOut" }}
@@ -58,6 +63,7 @@ export default function Projects() {
             استعرض مجموعة المشاريع التي أنجزناها بفخر، والتي تشهد على التزامنا بالجودة والابتكار.
           </p>
         </motion.div>
+
       </div>
     </section>
   );

@@ -10,7 +10,7 @@ export default function SplashPage() {
   const router = useRouter();
 
   useEffect(() => {
-    const totalDuration = 2500; // المدة الكلية بالميلي ثانية
+    const totalDuration = 2500; 
     const timer = setTimeout(() => {
       setShow(false);
       router.push("/home");
@@ -18,14 +18,13 @@ export default function SplashPage() {
     return () => clearTimeout(timer);
   }, [router]);
 
-  // Variants
   const logoVariants: Variants = {
     hidden: { opacity: 0, scale: 0.5 },
     visible: {
       opacity: 1,
       scale: 1,
       transition: {
-        type: "spring" as const,
+        type: "spring",
         stiffness: 70,
         damping: 12,
       },
@@ -59,7 +58,8 @@ export default function SplashPage() {
           exit={{ opacity: 0, transition: { duration: 0.8 } }}
         >
           <motion.div className="flex flex-col items-center space-y-4">
-            {/* الشعار */}
+
+            {/* الشعار من Cloudinary */}
             <motion.div
               variants={logoVariants}
               initial="hidden"
@@ -67,14 +67,15 @@ export default function SplashPage() {
               className="relative w-28 h-28 mb-4"
             >
               <Image
-                src="/logo.png"
+                src="https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230601/logo_zx8gyy.png"
                 alt="Alfull logo"
                 fill
                 className="object-contain drop-shadow-[0_0_20px_#FDB81C]"
+                priority
               />
             </motion.div>
 
-            {/* الخط المتدرج */}
+            {/* الخط */}
             <motion.div
               variants={lineVariants}
               initial="hidden"

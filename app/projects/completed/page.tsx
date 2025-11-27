@@ -2,16 +2,29 @@
 import { motion } from "framer-motion";
 
 const projects = [
-  { name: "تغذية مستودعات الحرس الوطني", image: "/project1.jpg" },
-  { name: "تمديدات الالياف البصرية STC", image: "/project2.jpg" },
-  { name: "واجهات وحدات سكنية", image: "/project3.jpg" },
-   { name: "اعمال سفلتة حفريات الطارئة -القصيم", image: "/project4.jpg" },
+  { 
+    name: "تغذية مستودعات الحرس الوطني", 
+    image: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230441/project1_nws3ip.jpg" 
+  },
+  { 
+    name: "تمديدات الالياف البصرية STC", 
+    image: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230452/project2_qxkckf.jpg" 
+  },
+  { 
+    name: "واجهات وحدات سكنية", 
+    image: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230460/project3_vpqwza.jpg" 
+  },
+  { 
+    name: "اعمال سفلتة حفريات الطارئة -القصيم", 
+    image: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230462/project4_cysnwv.jpg" 
+  },
 ];
 
 export default function CurrentProjects() {
   return (
     <section className="min-h-screen bg-[#121921] py-12 md:py-16 px-4 sm:px-6 lg:px-12">
-      {/* العنوان بشكل احترافي ومتجاوب */}
+      
+      {/* العنوان */}
       <div className="w-full flex items-center justify-center mb-8 md:mb-12">
         <h2 className="relative text-center font-extrabold text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-tight">
           بعض مشاريعنا المنجزة
@@ -34,17 +47,18 @@ export default function CurrentProjects() {
               className="w-full h-56 sm:h-64 md:h-72 lg:h-80 object-cover transition-transform duration-500 ease-in-out transform hover:scale-110"
             />
 
-            {/* التدرج والنص للجوال */}
+            {/* التدرج والنص */}
             <div className="absolute inset-0 flex items-end sm:items-center justify-center">
-              {/* التدرج على الجوال */}
+              
+              {/* التدرج للجوال */}
               <div className="absolute bottom-0 left-0 right-0 h-1/2 sm:hidden bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
 
-              {/* النص للجوال دائم الظهور */}
+              {/* النص للجوال */}
               <h3 className="sm:hidden absolute bottom-3 left-3 text-white font-bold text-lg px-2">
                 {project.name}
               </h3>
 
-              {/* النص على اللاب/تابلت يظهر عند hover */}
+              {/* النص للاب/تابلت بالـ hover */}
               <motion.div
                 variants={{ hover: { opacity: 1 } }}
                 initial={{ opacity: 0 }}
