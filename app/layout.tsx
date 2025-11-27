@@ -286,35 +286,33 @@ export function FloatingLogo({ lang }: { lang: "ar" | "en" }) {
                   exit="exit"
                   className="absolute bottom-24 flex flex-col items-center gap-4"
                 >
-                  {[
-{ href: "tel:+966505304806", 
-  src: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230429/phone_ntmvrd.svg", 
-  alt: "Call"
-}
-
-  { href: "mailto:office@alful.net", 
-  src: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230451/mail_efchil.svg", 
-  alt: "Email"
-}
-
-{ href: "https://wa.me/966505304806", 
-  src: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230428/whatsapp_ewf5vm.svg", 
-  alt: "WhatsApp"
-}
-
+{[
+  {
+    href: "tel:+966505304806",
+    src: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230429/phone_ntmvrd.svg",
+    alt: "Call",
+  },
+  {
+    href: "mailto:office@alful.net",
+    src: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230451/mail_efchil.svg",
+    alt: "Email",
+  },
+  {
+    href: "https://wa.me/966505304806",
+    src: "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764230428/whatsapp_ewf5vm.svg",
+    alt: "WhatsApp",
+  },
 ].map((icon, i) => (
-  
-                    <motion.a
-                      key={`icon-${i}-${lang}`}
-                      href={icon.href}
-                      target={icon.href.startsWith("http") ? "_blank" : undefined}
-                      rel="noreferrer"
-                      custom={i}
-                      variants={itemVariants}
-                      className="transition hover:-translate-y-1"
-                    >
-                      
-   <Image
+  <motion.a
+    key={`icon-${i}-${lang}`}
+    href={icon.href}
+    target={icon.href.startsWith("http") ? "_blank" : undefined}
+    rel="noreferrer"
+    custom={i}
+    variants={itemVariants}
+    className="transition hover:-translate-y-1"
+  >
+    <Image
       src={icon.src}
       alt={icon.alt}
       width={44}
@@ -322,6 +320,7 @@ export function FloatingLogo({ lang }: { lang: "ar" | "en" }) {
       className="w-11 h-11 object-contain"
     />
   </motion.a>
+
 ))}
                 </motion.div>
               )}
