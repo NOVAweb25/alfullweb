@@ -11,15 +11,25 @@ interface Slide {
 
 export default function LablePage() {
   const slides: Slide[] = [
-    { desktop: "/slide1-desktop.png", mobile: "/slide1-mobile.png" },
-    { desktop: "/slide2-desktop.png", mobile: "/slide2-mobile.png" },
+    {
+      desktop:
+        "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764418038/slide1-desktop_wd32cq.png",
+      mobile:
+        "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764417957/slide1-mobile_lnrgfi.png",
+    },
+    {
+      desktop:
+        "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764418002/slide2-desktop_iwthuo.png",
+      mobile:
+        "https://res.cloudinary.com/dyok8rqlg/image/upload/v1764417950/slide2-mobile_azp6l3.png",
+    },
   ];
 
   const [activeSlide, setActiveSlide] = useState(0);
   const [isMobile, setIsMobile] = useState(false);
   const sliderRef = useRef<HTMLDivElement>(null);
 
-  // ✅ كشف حجم الشاشة
+  // 🔍 تحديد ما إذا كانت الشاشة موبايل
   useEffect(() => {
     const handleResize = () => setIsMobile(window.innerWidth < 768);
     handleResize();
@@ -27,7 +37,7 @@ export default function LablePage() {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  // ✅ تحديد الشريحة النشطة عند scroll
+  // 🎯 تحديد الشريحة عند Scroll
   useEffect(() => {
     const slider = sliderRef.current;
     if (!slider) return;
